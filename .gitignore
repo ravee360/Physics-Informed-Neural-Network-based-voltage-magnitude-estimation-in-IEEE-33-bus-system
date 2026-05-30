@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.python-version
+venv/
+ENV/
+env/
+.venv/
+# virtual environments
+*.venv/
+
+# PyTorch / model artifacts
+*.pth
+*.ckpt
+*.pt
+*.ptl
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Logs and runtime
+*.log
+*.csv
+*.dat
+*.out
+*.pid
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+.env.local
+.env.*.local
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE files
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Local environment files
+*.local
+
+# Optional: dataset and generated artifacts
+# Comment out if you want to keep CSV data in Git
+# DATASET_GENERATION/*.csv
+# USER_INTERFACE_MODELLING/frontend/public/*.csv
